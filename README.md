@@ -32,7 +32,7 @@ Detailed project report available in this repository.
 
 ## 🔗 Full Project Repository
 The complete source code and implementation are available in the organization repository:
-[View Full Source Code](https://github.com/FINTRACE-LOAN-UTILISATION-TRACKING-APP)
+[View Full Source Code] (https://github.com/FINTRACE-LOAN-UTILISATION-TRACKING-APP)
 ---
 
 ## 👩‍💻 Developed By
